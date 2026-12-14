@@ -66,7 +66,7 @@ Cloud and DevOps are at the core of my work: I design and run applications on AW
 | Claude Certified Associate - Foundations | Anthropic | 2026-10-24 | [Credly](https://www.credly.com/badges/a69aad93-98b9-4d47-be94-648e4bab896d) |
 | AWS Certified DevOps Engineer – Professional | Amazon Web Services | 2025-11-28 | [Credly](https://www.credly.com/badges/965107d5-dcef-4f03-96fc-0ac473619dbd) |
 | AWS Certified Solutions Architect – Associate | Amazon Web Services | 2024-05-25 | [Credly](https://www.credly.com/badges/0b0f5e1c-ced7-44af-98b9-fe6b6996a748) |
-| Oracle Certified Professional: Java SE 17 Developer | Oracle | 2023-11-14 | |
+| Oracle Certified Professional: Java SE 17 Developer | Oracle | 2023-11-14 | [Oracle](https://catalog-education.oracle.com/pls/certview/sharebadge?id=4F0FF6604D9705845AE97B0E329CA62BF8CF0F885C58D7B1048EEC6E18D59ED7) |
 | AWS Certified Developer – Associate | Amazon Web Services | 2023-10-18 | [Credly](https://www.credly.com/badges/99b9cbd0-1461-4172-a99a-ed14ba5503a9) |
 | AWS Certified Cloud Practitioner | Amazon Web Services | 2023-08-29 | [Credly](https://www.credly.com/badges/5778e1a6-698a-4269-a75f-137b1b1d7e36) |
 <!-- brand-steward:end certifications -->
